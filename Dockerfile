@@ -1,2 +1,1 @@
 FROM n8nio/n8n:3.7.6
-USER 0
